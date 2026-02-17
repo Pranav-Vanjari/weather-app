@@ -1,0 +1,41 @@
+.skeleton {
+  background: #12182b;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.line {
+  height: 14px;
+  background: linear-gradient(
+    90deg,
+    #1a2040 25%,
+    #2a3060 37%,
+    #1a2040 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.large {
+  height: 24px;
+  width: 60%;
+}
+
+.medium {
+  width: 40%;
+}
+
+.small {
+  width: 30%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}

@@ -1,0 +1,15 @@
+.header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search {
+  background: #1a2040;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  outline: none;
+}

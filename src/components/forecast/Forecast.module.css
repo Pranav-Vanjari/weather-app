@@ -1,0 +1,29 @@
+.card {
+  background: #12182b;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.card {
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.list div {
+  text-align: center;
+  opacity: 0.9;
+}

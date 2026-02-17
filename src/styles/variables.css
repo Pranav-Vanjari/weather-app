@@ -1,0 +1,13 @@
+:root {
+  --bg-main: #0b0f1a;
+  --bg-card: rgba(255, 255, 255, 0.08);
+  --bg-glass: rgba(255, 255, 255, 0.12);
+
+  --text-primary: #ffffff;
+  --text-secondary: #c7c9d3;
+
+  --radius-lg: 18px;
+  --radius-md: 12px;
+
+  --blur: blur(14px);
+}

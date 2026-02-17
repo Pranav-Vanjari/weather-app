@@ -1,0 +1,33 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  height: 100vh;
+  background: #0b0f1a;
+  color: #ffffff;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #12182b;
+  border-radius: 16px;
+  padding: 20px;
+  min-height: 140px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,33 @@
+.card {
+  background: #12182b;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.temp {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.condition {
+  opacity: 0.8;
+}
+
+.card {
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.temp {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.condition {
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
